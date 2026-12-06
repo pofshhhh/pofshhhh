@@ -1,0 +1,84 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Hey, I'm Rinchen. High-school student in Ulaanbaatar, heading into law and building things for the web." width="100%">
+</picture>
+
+<br>
+
+I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in 2027. Alongside that I build
+things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
+they're in a legal code or in a codebase.
+
+**[Hearth](#hearth)** · **[Lumen Run](#lumen-run)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
+
+<br>
+
+## Selected work
+
+<br>
+
+<div align="center">
+  <h3 id="hearth">Hearth</h3>
+  <p><b>Hear NASA's views of Earth.</b><br>
+  Turns NASA Earth Information Center visualizations into sound, for blind and low-vision listeners first.
+  Built with team RUSTMN for NASA Space Apps 2026.</p>
+  <a href="https://hearth-lake.vercel.app/">
+    <img src="https://raw.githubusercontent.com/atuuuuuuu/earth-jukebox/main/public/media/01_night_lights/change-eic.webp" width="100%" alt="NASA's map of how night lights changed between 2012 and 2023, one of Hearth's tracks">
+  </a>
+  <p>
+    <a href="https://hearth-lake.vercel.app/"><img src="https://img.shields.io/badge/Live_site-b7791f?style=for-the-badge" alt="Live site"></a>
+    <a href="https://github.com/atuuuuuuu/earth-jukebox"><img src="https://img.shields.io/badge/Source-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
+  </p>
+</div>
+
+- **Eight tracks** of real NASA data: night lights, air quality, ocean currents, CO₂, lightning, aerosols,
+  sea temperature and El Niño.
+- **A line crosses the picture and whatever it crosses plays.** North sounds higher and in the left ear.
+- **Usable without sight:** keyboard only, screen-reader friendly, and the player answers "Where am I?" at any moment.
+- **My part:** the ocean-currents lesson, the El Niño track, the globe map builder, and test and
+  CI fixes.
+
+<sub><b>Stack</b> &nbsp; JavaScript · Web Audio · WebGL · Python · NumPy · GitHub Actions · Vercel</sub>
+
+<br><br>
+
+<div align="center">
+  <h3 id="lumen-run">Lumen Run</h3>
+  <p><b>A firefly, a maze, four shades.</b><br>
+  An original maze-chase game in one HTML file, with 17 colour themes and swipe controls on phones.</p>
+  <p>
+    <a href="https://lumenrun-eight.vercel.app/"><img src="https://img.shields.io/badge/Play-2f6fe0?style=for-the-badge" alt="Play Lumen Run"></a>
+  </p>
+</div>
+
+<sub><b>Stack</b> &nbsp; HTML · Canvas · JavaScript · Web Crypto</sub>
+
+<br><br>
+
+## Other work
+
+**SAT Practice** &nbsp;<sub>private for now</sub><br>
+A question bank with 2,170 questions for the digital SAT: practice by skill, filter by difficulty and check
+grid-in answers, with printable answer keys and solutions.
+
+**Tic Tac Toe** &nbsp;<sub>private for now</sub><br>
+Three AI levels: easy, medium, and an impossible one that never loses.
+
+<br>
+
+## Writing
+
+Research papers on **corporate law** and on **strict law and corruption in China**, written as part of my
+preparation to study law.
+
+<br>
+
+## Toolbox
+
+<a href="#toolbox"><img src="https://skillicons.dev/icons?i=js,html,css,py,nodejs,ts,nextjs,git,github,githubactions,vercel&perline=11" alt="JavaScript, HTML, CSS, Python, Node.js, TypeScript, Next.js, Git, GitHub, GitHub Actions, Vercel" width="480"></a>
+
+<br>
+
+<div align="center">
+  <sub>Have an idea or found a bug? Open an issue on any of my public repos.</sub>
+</div>

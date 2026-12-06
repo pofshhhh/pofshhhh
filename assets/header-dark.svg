@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="Hey, I'm Rinchen. High-school student in Ulaanbaatar, heading into law and building things for the web.">
+  <rect width="900" height="170" rx="16" fill="#0d1117"/>
+  <circle cx="820" cy="85" r="46" fill="none" stroke="#f0b429" stroke-width="3"/>
+  <circle cx="820" cy="85" r="8" fill="#f0b429"/>
+  <text x="40" y="78" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#e6edf3">Hey, I'm Rinchen</text>
+  <text x="40" y="118" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#8b949e">High-school student in Ulaanbaatar · heading into law · building things for the web</text>
+</svg>
