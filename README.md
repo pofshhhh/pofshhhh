@@ -9,7 +9,7 @@ I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in
 things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
 they're in a legal code or in a codebase.
 
-**[Hearth](#hearth)** · **[Lumen Run](#lumen-run)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
+**[Hearth](#hearth)** · **[Tic Tac Toe](#tic-tac-toe)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
 
 <br>
 
@@ -43,15 +43,16 @@ they're in a legal code or in a codebase.
 <br><br>
 
 <div align="center">
-  <h3 id="lumen-run">Lumen Run</h3>
-  <p><b>A firefly, a maze, four shades.</b><br>
-  An original maze-chase game in one HTML file, with 17 colour themes and swipe controls on phones.</p>
+  <h3 id="tic-tac-toe">Tic Tac Toe</h3>
+  <p><b>Three levels. The last one never loses.</b><br>
+  Easy, medium and impossible AI. The impossible level uses minimax, and a test plays every game to prove it can't lose.</p>
   <p>
-    <a href="https://lumenrun-eight.vercel.app/"><img src="https://img.shields.io/badge/Play-2f6fe0?style=for-the-badge" alt="Play Lumen Run"></a>
+    <a href="https://pofshhhh.github.io/Tic-Tac-Toe-demo/"><img src="https://img.shields.io/badge/Play-2f6fe0?style=for-the-badge" alt="Play Tic Tac Toe"></a>
+    <a href="https://github.com/pofshhhh/Tic-Tac-Toe-demo"><img src="https://img.shields.io/badge/Source-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
   </p>
 </div>
 
-<sub><b>Stack</b> &nbsp; HTML · Canvas · JavaScript · Web Crypto</sub>
+<sub><b>Stack</b> &nbsp; HTML · CSS · JavaScript · Node.js tests</sub>
 
 <br><br>
 
@@ -60,9 +61,6 @@ they're in a legal code or in a codebase.
 **SAT Practice** &nbsp;<sub>private for now</sub><br>
 A question bank with 2,170 questions for the digital SAT: practice by skill, filter by difficulty and check
 grid-in answers, with printable answer keys and solutions.
-
-**Tic Tac Toe** &nbsp;<sub>private for now</sub><br>
-Three AI levels: easy, medium, and an impossible one that never loses.
 
 <br>
 
