@@ -9,7 +9,7 @@ I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in
 things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
 they're in a legal code or in a codebase.
 
-**[Hearth](#hearth)** · **[Tic Tac Toe](#tic-tac-toe)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
+**[Hearth](#hearth)** · **[Tic Tac Toe](#tic-tac-toe)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
 
 <br>
 
@@ -53,6 +53,26 @@ they're in a legal code or in a codebase.
 </div>
 
 <sub><b>Stack</b> &nbsp; HTML · CSS · JavaScript · Node.js tests</sub>
+
+<br><br>
+
+<div align="center">
+  <h3 id="uapplication-tracker">UApplication Tracker</h3>
+  <p><b>Every university application in one place.</b><br>
+  Search and add any university, see what each one asks for, count down to deadlines,
+  and get a rough chance estimate from your SAT and IELTS.</p>
+  <p>
+    <a href="https://pofshhhh.github.io/UApplication-Tracker/"><img src="https://img.shields.io/badge/Try_it-2f5d50?style=for-the-badge" alt="Try UApplication Tracker"></a>
+    <a href="https://github.com/pofshhhh/UApplication-Tracker"><img src="https://img.shields.io/badge/Source-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
+  </p>
+</div>
+
+- **Search to add:** pick a university and its country, acceptance rate, SAT range and IELTS minimum are filled in.
+- **Yes / No / Done** for each requirement: personal statement, letters, tests, scholarship and more.
+- **Chance estimate** with the reasons shown, so you can see why a school is a reach, target or safety.
+- **No account needed:** data stays in your browser, with export and import for backups.
+
+<sub><b>Stack</b> &nbsp; HTML · CSS · JavaScript</sub>
 
 <br><br>
 
