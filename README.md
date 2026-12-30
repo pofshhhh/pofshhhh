@@ -7,7 +7,7 @@ I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in
 things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
 they're in a legal code or in a codebase. The header is a nod to the producer Rory in early 20s.
 
-**[Hearth](#hearth)** · **[Plain Earth](#plain-earth)** · **[Tic Tac Toe](#tic-tac-toe)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
+**[Hearth](#hearth)** · **[Plain Earth](#plain-earth)** · **[PulseDeck](#pulsedeck)** · **[Tic Tac Toe](#tic-tac-toe)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
 
 <br>
 
@@ -64,6 +64,24 @@ they're in a legal code or in a codebase. The header is a nod to the producer Ro
 <br><br>
 
 <div align="center">
+  <h3 id="pulsedeck">PulseDeck</h3>
+  <p><b>A music streaming app where even the music is made from code.</b><br>
+  8 made-up artists and 24 tracks. Scripts wrote the sound and drew every cover.</p>
+  <p><img src="https://raw.githubusercontent.com/pofshhhh/pulsedeck/main/public/covers/grout.svg" width="16%" alt=""> <img src="https://raw.githubusercontent.com/pofshhhh/pulsedeck/main/public/covers/coin-return.svg" width="16%" alt=""> <img src="https://raw.githubusercontent.com/pofshhhh/pulsedeck/main/public/covers/exit-41.svg" width="16%" alt=""> <img src="https://raw.githubusercontent.com/pofshhhh/pulsedeck/main/public/covers/kindling.svg" width="16%" alt=""> <img src="https://raw.githubusercontent.com/pofshhhh/pulsedeck/main/public/covers/last-tram.svg" width="16%" alt=""> <img src="https://raw.githubusercontent.com/pofshhhh/pulsedeck/main/public/covers/slow-weather.svg" width="16%" alt=""></p>
+  <p>
+    <a href="https://github.com/pofshhhh/pulsedeck"><img src="https://img.shields.io/badge/Source-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
+  </p>
+</div>
+
+- **A full app:** accounts, a player with a queue, daily mixes and a yearly Rewind.
+- **Bring your own likes:** import the names of your liked songs from a Spotify export.
+- **No packages to install:** `npm start` runs it on your computer, with a demo account to look around.
+
+<sub><b>Stack</b> &nbsp; Node.js · SQLite · JavaScript · Python · NumPy</sub>
+
+<br><br>
+
+<div align="center">
   <h3 id="tic-tac-toe">Tic Tac Toe</h3>
   <p><b>Three levels. The last one never loses.</b><br>
   Easy, medium and impossible AI. The impossible level uses minimax, and a test plays every game to prove it can't lose.</p>
@@ -98,6 +116,12 @@ they're in a legal code or in a codebase. The header is a nod to the producer Ro
 <br><br>
 
 ## Other work
+
+**[SAT Seat Tracker](https://github.com/pofshhhh/Sat-Seat-Tracker)** &nbsp;<sub>Python</sub><br>
+Checks which SAT test centers still have open seats, in any country, and beeps when one opens.
+
+**[Mind map](https://github.com/pofshhhh/mindmap)** &nbsp;<sub>Python</sub><br>
+Turns an Obsidian vault into a mind map you can click through in the browser.
 
 **SAT Practice** &nbsp;<sub>private for now</sub><br>
 A question bank with 2,170 questions for the digital SAT: practice by skill, filter by difficulty and check
