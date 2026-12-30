@@ -1,11 +1,11 @@
-<img src="assets/rori.svg" alt="Hey, I'm Rori in early 20s. Heading into law, building for the web." width="100%">
+<img src="assets/rinchen.svg" alt="Hey, I'm Rinchen in early 20s. Heading into law, building for the web." width="100%">
 <a href="https://music.apple.com/us/album/%E9%99%BD%E3%81%A0%E3%81%BE%E3%82%8A%E3%81%AE%E5%AF%92%E3%81%95/1727673553?i=1727673554"><img src="assets/song.svg" alt="Play the song: 陽だまりの寒さ by Rory in early 20s, on Apple Music" width="100%"></a>
 
 <br>
 
 I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in 2027. Alongside that I build
 things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
-they're in a legal code or in a codebase. The name up there is a nod to the producer Rory in early 20s.
+they're in a legal code or in a codebase. The header is a nod to the producer Rory in early 20s.
 
 **[Hearth](#hearth)** · **[Tic Tac Toe](#tic-tac-toe)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
 
