@@ -1,11 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Hey, I'm Rinchen. High-school student in Ulaanbaatar, heading into law and building things for the web." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <img src="assets/intro-light.svg" alt="Hey, I'm Rori. In my early 20s, in Ulaanbaatar, heading into law and building things for the web." width="100%">
 </picture>
 
 <br>
 
-I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in 2027. Alongside that I build
+I'm in my early 20s, living in Ulaanbaatar, Mongolia, and applying to study **law** in 2027. Alongside that I build
 things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
 they're in a legal code or in a codebase.
 

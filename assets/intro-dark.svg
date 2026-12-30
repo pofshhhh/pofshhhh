@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Hey, I'm Rinchen. High-school student in Ulaanbaatar, heading into law and building things for the web.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Hey, I'm Rori. In my early 20s, in Ulaanbaatar, heading into law and building things for the web.">
   <style>
     text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
     .title { fill: #e6edf3; font-size: 42px; font-weight: 700; opacity: 0; animation: rise .9s ease-out .2s forwards; }
@@ -25,8 +25,8 @@
     }
   </style>
   <rect width="900" height="190" rx="16" fill="#0d1117"/>
-  <text class="title" x="40" y="72">Hey, I'm Rinchen</text>
-  <text class="sub" x="40" y="108">High-school student in Ulaanbaatar · heading into law · building for the web</text>
+  <text class="title" x="40" y="72">Hey, I'm Rori</text>
+  <text class="sub" x="40" y="108">In my early 20s, in Ulaanbaatar · heading into law · building for the web</text>
   <rect class="cover" x="36" y="88" width="660" height="30"/>
   <rect class="cursor" x="38" y="91" width="2.5" height="22"/>
   <rect class="bar" x="40" y="130" width="5" height="22" rx="2" style="animation-delay:-0.00s"/><rect class="bar" x="49" y="130" width="5" height="22" rx="2" style="animation-delay:-0.37s"/><rect class="bar" x="58" y="130" width="5" height="22" rx="2" style="animation-delay:-0.74s"/><rect class="bar" x="67" y="130" width="5" height="22" rx="2" style="animation-delay:-1.11s"/><rect class="bar" x="76" y="130" width="5" height="22" rx="2" style="animation-delay:-0.18s"/><rect class="bar" x="85" y="130" width="5" height="22" rx="2" style="animation-delay:-0.55s"/><rect class="bar" x="94" y="130" width="5" height="22" rx="2" style="animation-delay:-0.92s"/><rect class="bar" x="103" y="130" width="5" height="22" rx="2" style="animation-delay:-1.29s"/><rect class="bar" x="112" y="130" width="5" height="22" rx="2" style="animation-delay:-0.36s"/><rect class="bar" x="121" y="130" width="5" height="22" rx="2" style="animation-delay:-0.73s"/><rect class="bar" x="130" y="130" width="5" height="22" rx="2" style="animation-delay:-1.10s"/><rect class="bar" x="139" y="130" width="5" height="22" rx="2" style="animation-delay:-0.17s"/><rect class="bar" x="148" y="130" width="5" height="22" rx="2" style="animation-delay:-0.54s"/><rect class="bar" x="157" y="130" width="5" height="22" rx="2" style="animation-delay:-0.91s"/>
