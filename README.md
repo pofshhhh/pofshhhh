@@ -7,7 +7,7 @@ I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in
 things for the browser: games, study tools and a NASA data project. I like knowing how rules work, whether
 they're in a legal code or in a codebase. The header is a nod to the producer Rory in early 20s.
 
-**[Hearth](#hearth)** · **[Tic Tac Toe](#tic-tac-toe)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
+**[Hearth](#hearth)** · **[Plain Earth](#plain-earth)** · **[Tic Tac Toe](#tic-tac-toe)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
 
 <br>
 
@@ -37,6 +37,29 @@ they're in a legal code or in a codebase. The header is a nod to the producer Ro
   CI fixes.
 
 <sub><b>Stack</b> &nbsp; JavaScript · Web Audio · WebGL · Python · NumPy · GitHub Actions · Vercel</sub>
+
+<br><br>
+
+<div align="center">
+  <h3 id="plain-earth">Plain Earth</h3>
+  <p><b>NASA's maps in plain words.</b><br>
+  A 3D globe you can turn and zoom, for people who can see a scientific map but can't read it.
+  The sister site of Hearth.</p>
+  <a href="https://plain-earth.vercel.app">
+    <img src="assets/plain-earth.webp" width="100%" alt="Plain Earth showing how warm the sea is on a 3D globe, with a play button for October 2022">
+  </a>
+  <p>
+    <a href="https://plain-earth.vercel.app"><img src="https://img.shields.io/badge/Live_site-0d7f8a?style=for-the-badge" alt="Live site"></a>
+    <a href="https://github.com/pofshhhh/plain-earth"><img src="https://img.shields.io/badge/Source-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
+  </p>
+</div>
+
+- **Six maps, one rule:** taller and brighter means more. El Niño, city lights, dirty air, warm seas, lightning and dust.
+- **Pick any place** and get one plain sentence about it.
+- **Press play** to watch five years of sea temperatures, or 12 years of city lights.
+- **Also in there:** short tours, a film, a guessing game and then-and-now views.
+
+<sub><b>Stack</b> &nbsp; JavaScript · three.js · Python · NumPy · OpenCV · Vercel</sub>
 
 <br><br>
 
