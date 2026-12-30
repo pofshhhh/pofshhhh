@@ -138,9 +138,10 @@ they're in a legal code or in a codebase. The header is a nod to the producer Ro
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/pofshhhh/Sat-Seat-Tracker"><img src="assets/sat-seat-tracker.webp" width="100%" alt="SAT Seat Tracker listing test centers in South Korea as open or full"></a>
-      <br><b><a href="https://github.com/pofshhhh/Sat-Seat-Tracker">SAT Seat Tracker</a></b> &nbsp;<sub>Python</sub><br>
-      Checks which SAT test centers still have open seats, in any country, and beeps when one opens.
+      <a href="https://github.com/pofshhhh/Sat-Seat-Tracker"><img src="assets/sat-seat-tracker-3d.webp" width="100%" alt="SAT Seat Tracker: exam desks on a city square in Ulaanbaatar at dusk, one per test center, with lamps lit where seats are open"></a>
+      <br><b><a href="https://github.com/pofshhhh/Sat-Seat-Tracker">SAT Seat Tracker</a></b> &nbsp;<sub>Python · three.js</sub><br>
+      Shows every SAT test center as a desk on a 3D city square: lamp on means seats are open. Works for 176 countries,
+      sounds an alarm when a seat opens, and checks Mongolia around the clock.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/pofshhhh/mindmap"><img src="assets/mindmap.webp" width="100%" alt="A colourful mind map of an example study vault, from folders to notes to links"></a>
