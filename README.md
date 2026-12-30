@@ -4,10 +4,10 @@
 <br>
 
 I'm a high-school student in Ulaanbaatar, Mongolia, applying to study **law** in 2027. Alongside that I build
-things for the browser: study tools, a music app and two NASA map projects. I like knowing how rules work, whether
+things for the browser: study tools, a music app, a horror game and two NASA map projects. I like knowing how rules work, whether
 they're in a legal code or in a codebase. The header is a nod to the producer Rory in early 20s.
 
-**[Hearth](#hearth)** · **[Plain Earth](#plain-earth)** · **[PulseDeck](#pulsedeck)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
+**[Hearth](#hearth)** · **[Plain Earth](#plain-earth)** · **[PulseDeck](#pulsedeck)** · **[Saltmarrow](#saltmarrow)** · **[UApplication Tracker](#uapplication-tracker)** · [Other work](#other-work) · [Writing](#writing) · [Toolbox](#toolbox)
 
 <br>
 
@@ -83,6 +83,30 @@ they're in a legal code or in a codebase. The header is a nod to the producer Ro
 - **No packages to install:** `npm start` runs it on your computer, with a demo account to look around.
 
 <sub><b>Stack</b> &nbsp; Node.js · SQLite · JavaScript · Python · NumPy</sub>
+
+<br><br>
+
+<div align="center">
+  <h3 id="saltmarrow">Saltmarrow</h3>
+  <p><b>A horror game that looks like a worn VHS tape from 1986.</b><br>
+  A radio operator picks up her missing son's voice, coming from an old sea house that was once a children's hospital.
+  She walks out at low tide. Then the way back goes under water.</p>
+  <a href="https://saltmarrow-two.vercel.app">
+    <img src="assets/saltmarrow.webp" width="100%" alt="Saltmarrow: a dark staircase with a torn red carpet, lit by a small flame, and a nun standing at the top">
+    <img src="assets/saltmarrow-theatre.webp" width="49%" alt="Saltmarrow: a figure behind bent bars in the flooded operating theatre">
+    <img src="assets/saltmarrow-library.webp" width="49%" alt="Saltmarrow: the records room, with full shelves and papers on a table">
+  </a>
+  <p>
+    <a href="https://saltmarrow-two.vercel.app"><img src="https://img.shields.io/badge/Play-c8452c?style=for-the-badge" alt="Play Saltmarrow in the browser"></a>
+  </p>
+</div>
+
+- **Four ways to play:** a story with three endings, a shuffled version, and two shorter modes with their own monsters.
+- **She hunts by sound.** Walk softly, hide under beds, crawl through vents, and put out your lamp.
+- **Made from scratch:** its own 3D renderer, models and sound, with no game engine.
+- **Good to know:** it has jump scares, and it needs a computer with a keyboard and mouse.
+
+<sub><b>Stack</b> &nbsp; JavaScript · WebGL · Web Audio · Blender · Vercel</sub>
 
 <br><br>
 
