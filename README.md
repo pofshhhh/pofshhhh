@@ -112,24 +112,25 @@ they're in a legal code or in a codebase. The header is a nod to the producer Ro
 
 <div align="center">
   <h3 id="uapplication-tracker">UApplication Tracker</h3>
-  <p><b>Every university application in one place.</b><br>
-  Search and add any university, see what each one asks for, count down to deadlines,
-  and get a rough chance estimate from your SAT and IELTS.</p>
+  <p><b>Your university applications, as a 3D campus.</b><br>
+  Every university you add is a building. Finish what it asks for and the building goes up.</p>
   <a href="https://pofshhhh.github.io/UApplication-Tracker/">
-    <img src="assets/uapplication-tracker.webp" width="100%" alt="UApplication Tracker with four example universities, ticks for finished requirements and a countdown to the next deadline">
+    <img src="assets/uapplication-tracker-campus.webp" width="100%" alt="UApplication Tracker: a sunny 3D campus with five example universities, some finished and some still see-through outlines with cranes beside them">
+    <img src="assets/uapplication-tracker-edit.webp" width="100%" alt="One half-built university close up, next to its list of requirements with four of six ticked">
   </a>
   <p>
-    <a href="https://pofshhhh.github.io/UApplication-Tracker/"><img src="https://img.shields.io/badge/Try_it-2f5d50?style=for-the-badge" alt="Try UApplication Tracker"></a>
+    <a href="https://pofshhhh.github.io/UApplication-Tracker/"><img src="https://img.shields.io/badge/Try_it-b8432b?style=for-the-badge" alt="Try UApplication Tracker"></a>
     <a href="https://github.com/pofshhhh/UApplication-Tracker"><img src="https://img.shields.io/badge/Source-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
   </p>
 </div>
 
 - **Search to add:** pick a university and its country, acceptance rate, SAT range and IELTS minimum are filled in.
-- **Yes / No / Done** for each requirement: personal statement, letters, tests, scholarship and more.
+- **Tick and watch it build:** mark what each university needs, and every finished item adds to its building.
+- **See what is urgent:** a red light means a deadline within 14 days, and flags show where each application stands.
 - **Chance estimate** with the reasons shown, so you can see why a school is a reach, target or safety.
 - **No account needed:** data stays in your browser, with export and import for backups.
 
-<sub><b>Stack</b> &nbsp; HTML · CSS · JavaScript</sub>
+<sub><b>Stack</b> &nbsp; JavaScript · three.js · HTML · CSS</sub>
 
 <br><br>
 
